@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AyurSutra - Panchakarma Patient Management</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">AyurSutra</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+            <a class="btn btn-warning text-dark ms-2 px-4 fw-semibold" href="login.html">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content text-center">
+      <h1>Reviving Health with Panchakarma</h1>
+      <p>Digital Patient Management & Therapy Scheduling Software</p>
+      <a href="#features" class="btn btn-success btn-lg mt-3">Explore Features</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container py-5 text-center">
+    <h2 class="mb-4">Why AyurSutra?</h2>
+    <p>
+      Panchakarma is gaining global recognition for detoxification, rejuvenation,
+      and chronic disease management. AyurSutra integrates traditional authenticity
+      with modern digital efficiency to enhance patient care.
+    </p>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Key Features</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-3 shadow-sm">
+            <h5 class="card-title">📅 Automated Scheduling</h5>
+            <p class="card-text">Easily plan and manage therapy sessions for patients and practitioners.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow-sm">
+            <h5 class="card-title">🔔 Notifications</h5>
+            <p class="card-text">Get reminders for pre-procedure & post-procedure precautions.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow-sm">
+            <h5 class="card-title">📊 Real-Time Tracking</h5>
+            <p class="card-text">Monitor therapy progress with charts, milestones & patient feedback.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Get in Touch</h2>
+    <form class="row g-3">
+      <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="col-md-6">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="col-12">
+        <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+      </div>
+      <div class="col-12 text-center">
+        <button class="btn btn-success px-4" type="submit">Send Message</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 AyurSutra | All Rights Reserved</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

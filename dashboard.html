@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - AyurSutra</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2 class="logo">AyurSutra</h2>
+    <ul>
+      <li><a href="#overview">📊 Dashboard</a></li>
+      <li><a href="#schedule">📅 Therapy Schedule</a></li>
+      <li><a href="#notifications">🔔 Notifications</a></li>
+      <li><a href="#feedback">📝 Feedback</a></li>
+      <li><a href="index.html">↩ Logout</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="header">
+      <h2>Welcome, Patient</h2>
+      <p>Your personalized Panchakarma therapy dashboard</p>
+    </div>
+
+    <!-- Overview Section -->
+    <section id="overview" class="overview">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card p-3 shadow-sm">
+            <h5>Upcoming Session</h5>
+            <p>Next therapy: <b>Shirodhara</b> <br> Date: 10 Sept 2025, 11:00 AM</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow-sm">
+            <h5>Progress</h5>
+            <p>Completed: 4 / 10 Sessions</p>
+            <div class="progress">
+              <div class="progress-bar bg-success" style="width:40%">40%</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow-sm">
+            <h5>Recovery Tips</h5>
+            <p>Drink warm water, avoid cold foods, and rest well after therapy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule mt-5">
+      <h3 class="mb-3">Therapy Schedule Calendar</h3>
+      <div class="calendar">
+        <div class="calendar-header">
+          <button class="btn btn-sm btn-outline-success">&lt;</button>
+          <h5>September 2025</h5>
+          <button class="btn btn-sm btn-outline-success">&gt;</button>
+        </div>
+        <table class="table table-bordered text-center">
+          <thead>
+            <tr>
+              <th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th>
+              <th>Thu</th><th>Fri</th><th>Sat</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td><td>1</td><td>2</td><td>3</td>
+              <td class="therapy">4<br><small>Abhyanga</small></td><td>5</td><td>6</td>
+            </tr>
+            <tr>
+              <td>7</td><td>8</td><td class="therapy">9<br><small>Shirodhara</small></td><td>10</td>
+              <td>11</td><td>12</td><td>13</td>
+            </tr>
+            <tr>
+              <td>14</td><td>15</td><td>16</td><td class="therapy">17<br><small>Vamana</small></td>
+              <td>18</td><td>19</td><td>20</td>
+            </tr>
+            <tr>
+              <td>21</td><td>22</td><td>23</td><td>24</td>
+              <td>25</td><td class="therapy">26<br><small>Basti</small></td><td>27</td>
+            </tr>
+            <tr>
+              <td>28</td><td>29</td><td>30</td><td></td><td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Notifications -->
+    <section id="notifications" class="mt-5">
+      <h3>Notifications</h3>
+      <ul class="list-group">
+        <li class="list-group-item">⚠ Drink only warm water before tomorrow’s therapy.</li>
+        <li class="list-group-item">✅ Your last session feedback has been submitted.</li>
+      </ul>
+    </section>
+
+    <!-- Feedback -->
+    <section id="feedback" class="mt-5">
+      <h3>Submit Feedback</h3>
+      <form>
+        <textarea class="form-control mb-3" rows="4" placeholder="How are you feeling after therapy?"></textarea>
+        <button class="btn btn-success">Submit</button>
+      </form>
+    </section>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

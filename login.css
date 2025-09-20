@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('https://images.unsplash.com/photo-1611078489935-0c1e8a9e741b') 
+              no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login Box */
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.login-box {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.login-box h2 {
+  color: #2d6a4f;
+  font-weight: bold;
+}
+
+.btn-success {
+  background: #2d6a4f;}

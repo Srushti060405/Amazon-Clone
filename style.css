@@ -1,0 +1,53 @@
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: #2d6a4f;
+}
+.navbar a {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1588776814546-ec7d6ae4cd53?auto=format&fit=crop&w=1600&q=80')
+              no-repeat center center/cover;
+  color: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-content {
+  background-color: rgba(0, 0, 0, 0.4); /* slight dark overlay */
+  padding: 30px;
+  border-radius: 12px;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+/* Features Section */
+.features .card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+.features .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+.footer {
+  background: #1b4332;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
